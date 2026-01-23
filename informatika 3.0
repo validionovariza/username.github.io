@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Video + Deskripsi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+        iframe {
+            width: 100%;
+            height: 500px;
+            border-radius: 12px;
+            border: none;
+        }
+        .caption {
+            background: #1e293b;
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 10px;
+            text-align: left;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <iframe 
+        src="https://www.youtube.com/embed/KoEDRc2gq6c?si=xKHEIObYnBvKMTtS"
+        allowfullscreen>
+    </iframe>
+
+    <div class="caption">
+        <strong>Peristiwa G30S PKI</strong><br><br>
+        Peristiwa Gerakan 30 September 1965 (G30S) merupakan salah satu peristiwa penting dalam sejarah Indonesia. Kejadian ini ditandai dengan penculikan dan terbunuhnya beberapa perwira tinggi TNI Angkatan Darat yang kemudian mengguncang stabilitas politik dan keamanan nasional..<br>
+        
+    </div>
+</div>
+
+</body>
+</html>
